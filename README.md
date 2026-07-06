@@ -59,6 +59,7 @@ Currently using ~~Ventura~~ Tahoe on this laptop for development/study as a **se
 
 ## What's not working
 - AirDrop (I believe is possible but didn't bother fixing)
+- *System Settings* and *About this Mac* crash upon opening some time after boot
 - Many NootedRed-specific issues
 
 In my experience, NootedRed stability is overall similar in all tested macOS versions now. All iGPU related issues I've encountered are recognized NootedRed issues:
