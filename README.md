@@ -59,6 +59,7 @@ Currently using ~~Ventura~~ Tahoe on this laptop for development/study as a **se
 
 ## What's not working
 - AirDrop (I believe is possible but didn't bother fixing)
+- iMessage and Continuity features aren't working for some reason (need to investigate)
 - *System Settings* and *About this Mac* crash upon opening some time after boot
 - Many NootedRed-specific issues
 
